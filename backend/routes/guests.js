@@ -66,7 +66,7 @@ router.patch('/:id/checkin', requireRole('organizer', 'staff'), (req, res) => {
   res.json({ ok: true });
 });
 
-// DELETE /api/guests/:id
+// DELETE /api/guest/:id
 router.delete('/:id', requireRole('organizer'), (req, res) => {
   db.prepare('DELETE FROM guests WHERE id = ?').run(Number(req.params.id));
   res.json({ ok: true });
