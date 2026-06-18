@@ -1,3 +1,4 @@
+// Layout - Abdelrahman Saro 19002290
 // src/components/Layout.jsx — sidebar shell with role-aware navigation.
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
