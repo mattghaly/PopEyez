@@ -9,7 +9,8 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const dbPath = path.join(__dirname, 'popeyez.db');
+// DB_PATH lets hosting platforms (e.g. Vercel, where only /tmp is writable) choose where the file lives.
+const dbPath = process.env.DB_PATH || path.join(__dirname, 'popeyez.db');
 
 const SQL = await initSqlJs();
 const raw = fs.existsSync(dbPath) ? new SQL.Database(fs.readFileSync(dbPath)) : new SQL.Database();
