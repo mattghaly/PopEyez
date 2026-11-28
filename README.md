@@ -1,5 +1,7 @@
 # PopEyez — Pop-Up Café Event Management Platform
 
+**Live demo:** https://popeyez.vercel.app — log in with `organizer@popeyez.com` / `password123` (demo data resets periodically; the first load may take a few seconds).
+
 PopEyez is a full-stack web application that helps people run pop-up café events
 from start to finish: finding and booking a venue, planning the event, assigning
 work to staff, sourcing supplies from vendors, inviting guests, coordinating the
